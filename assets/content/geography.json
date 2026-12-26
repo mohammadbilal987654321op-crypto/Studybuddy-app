@@ -1,0 +1,64 @@
+{
+ "id": "geography",
+ "title": "Geography",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "g-lat",
+     "title": "Latitude and longitude",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Latitude shows how far north or south of the Equator. Longitude shows east or west of the Prime Meridian.",
+     "simpler": "Two numbers that pin a place.",
+     "example": "Equator: 0° latitude",
+     "another": "Greenwich: 0° longitude",
+     "task": "Look up your town.",
+     "question": {
+      "prompt": "The Equator is at",
+      "options": [
+       "90° latitude",
+       "0° latitude",
+       "0° longitude"
+      ],
+      "answer": 1,
+      "hint": "It splits north from south.",
+      "again": "90° is at the poles."
+     }
+    },
+    {
+     "id": "g-water",
+     "title": "The water cycle",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Water evaporates, condenses into clouds, falls as rain and collects again.",
+     "simpler": "Water goes up, comes down and repeats.",
+     "example": "Puddles drying",
+     "another": "Drops on a cold glass",
+     "task": "Draw the cycle.",
+     "question": {
+      "prompt": "Water vapour turning into droplets is",
+      "options": [
+       "evaporation",
+       "collection",
+       "condensation"
+      ],
+      "answer": 2,
+      "hint": "Think of the cold glass.",
+      "again": "Evaporation is the opposite change."
+     }
+    }
+   ],
+   "project": {
+    "title": "Weather log",
+    "checklist": [
+     "Record weather for a week",
+     "Draw symbols",
+     "Spot a pattern"
+    ]
+   }
+  }
+ ]
+}

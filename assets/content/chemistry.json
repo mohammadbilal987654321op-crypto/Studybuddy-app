@@ -1,0 +1,121 @@
+{
+ "id": "chemistry",
+ "title": "Chemistry",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "c-states",
+     "title": "States of matter",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Matter is commonly solid, liquid or gas, depending on how its particles move.",
+     "simpler": "Ice, water, steam.",
+     "example": "Ice melting",
+     "another": "Water boiling",
+     "task": "Find one of each at home.",
+     "question": {
+      "prompt": "In which state are particles furthest apart?",
+      "options": [
+       "Gas",
+       "Solid",
+       "Liquid"
+      ],
+      "answer": 0,
+      "hint": "Which one spreads to fill a room?",
+      "again": "Gas particles move freely with big gaps."
+     }
+    },
+    {
+     "id": "c-atoms",
+     "title": "Atoms and elements",
+     "minutes": 10,
+     "checked": false,
+     "explain": "An atom has a nucleus of protons and neutrons, with electrons around it. The number of protons decides the element.",
+     "simpler": "Atoms are tiny building blocks.",
+     "example": "Hydrogen has 1 proton",
+     "another": "Carbon has 6 protons",
+     "task": "Look up the protons in oxygen.",
+     "question": {
+      "prompt": "What decides which element an atom is?",
+      "options": [
+       "Number of neutrons",
+       "Its size",
+       "Number of protons"
+      ],
+      "answer": 2,
+      "hint": "It is the atomic number.",
+      "again": "Every carbon atom has 6 protons."
+     }
+    },
+    {
+     "id": "c-water",
+     "title": "Compounds",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A compound joins different elements chemically.",
+     "simpler": "New team, new behaviour.",
+     "example": "Water, H₂O",
+     "another": "Salt, NaCl",
+     "task": "Name the elements in CO₂.",
+     "question": {
+      "prompt": "How many hydrogen atoms are in one water molecule?",
+      "options": [
+       "1",
+       "2",
+       "3"
+      ],
+      "answer": 1,
+      "hint": "Read the small number in H₂O.",
+      "again": "The 2 belongs to the H before it."
+     }
+    }
+   ],
+   "project": {
+    "title": "Kitchen sorting",
+    "checklist": [
+     "List five materials",
+     "Mark solid, liquid or gas",
+     "Note one change you saw"
+    ]
+   }
+  },
+  {
+   "title": "Going further",
+   "topics": [
+    {
+     "id": "c-acid",
+     "title": "Acids and bases",
+     "minutes": 10,
+     "checked": false,
+     "explain": "On the pH scale at room temperature, below 7 is acidic, 7 is neutral, above 7 is basic. Never taste chemicals to test them.",
+     "simpler": "Lemon juice is acidic, soapy water is basic.",
+     "example": "Vinegar: acid",
+     "another": "Baking soda solution: base",
+     "task": "Sort three household liquids using their labels.",
+     "question": {
+      "prompt": "A liquid of pH 7 is",
+      "options": [
+       "acidic",
+       "basic",
+       "neutral"
+      ],
+      "answer": 2,
+      "hint": "It is the middle.",
+      "again": "Below 7 and above 7 are the two sides."
+     }
+    }
+   ],
+   "project": {
+    "title": "Indicator notes",
+    "checklist": [
+     "Ask an adult to help",
+     "Try red cabbage water as an indicator",
+     "Record colours"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "physics",
+ "title": "Physics",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "p-speed",
+     "title": "Speed",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Speed is distance divided by time.",
+     "simpler": "How far you go each second or hour.",
+     "example": "100 m in 20 s = 5 m/s",
+     "another": "60 km in 2 h = 30 km/h",
+     "task": "Time a short walk and find your speed.",
+     "question": {
+      "prompt": "A bus goes 150 km in 3 hours. Speed?",
+      "options": [
+       "450 km/h",
+       "153 km/h",
+       "50 km/h"
+      ],
+      "answer": 2,
+      "hint": "Divide distance by time.",
+      "again": "How far does it go in just one of the 3 hours?"
+     }
+    },
+    {
+     "id": "p-force",
+     "title": "Force and motion",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A force is a push or pull. An unbalanced force changes how something moves.",
+     "simpler": "Push harder, speed up more.",
+     "example": "Kicking a ball",
+     "another": "Brakes slowing a bicycle",
+     "task": "Name three forces you used today.",
+     "question": {
+      "prompt": "A book rests on a table. The forces on it are",
+      "options": [
+       "balanced",
+       "absent",
+       "unbalanced"
+      ],
+      "answer": 0,
+      "hint": "Is its motion changing?",
+      "again": "Gravity pulls down and the table pushes up equally."
+     }
+    },
+    {
+     "id": "p-energy",
+     "title": "Energy",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Energy is the ability to do work. It changes form but is not created or destroyed.",
+     "simpler": "Energy moves around and changes its costume.",
+     "example": "A torch: chemical to light",
+     "another": "A fan: electrical to motion",
+     "task": "Trace the energy changes in a phone.",
+     "question": {
+      "prompt": "A falling ball changes stored height energy into",
+      "options": [
+       "movement energy",
+       "nothing",
+       "new energy"
+      ],
+      "answer": 0,
+      "hint": "What is it doing more of?",
+      "again": "It gets faster as it gets lower."
+     }
+    }
+   ],
+   "project": {
+    "title": "Ramp test",
+    "checklist": [
+     "Roll a ball down a ramp",
+     "Change the height",
+     "Write what changed"
+    ]
+   }
+  },
+  {
+   "title": "Going further",
+   "topics": [
+    {
+     "id": "p-newton",
+     "title": "Newton's second law",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Force equals mass times acceleration: F = ma.",
+     "simpler": "Heavier things need more push to speed up equally.",
+     "example": "2 kg at 3 m/s² needs 6 N",
+     "another": "10 kg at 1 m/s² needs 10 N",
+     "task": "Make up one F = ma sum.",
+     "question": {
+      "prompt": "Force to give 5 kg an acceleration of 2 m/s²?",
+      "options": [
+       "7 N",
+       "2.5 N",
+       "10 N"
+      ],
+      "answer": 2,
+      "hint": "Multiply.",
+      "again": "F = m × a, so 5 × 2."
+     }
+    },
+    {
+     "id": "p-ohm",
+     "title": "Ohm's law",
+     "minutes": 10,
+     "checked": false,
+     "explain": "For many conductors at steady temperature, V = I × R.",
+     "simpler": "More push (volts) gives more flow (current).",
+     "example": "2 A through 3 Ω needs 6 V",
+     "another": "12 V across 4 Ω gives 3 A",
+     "task": "Find R when V = 9 and I = 3.",
+     "question": {
+      "prompt": "12 V across 6 Ω. Current?",
+      "options": [
+       "72 A",
+       "2 A",
+       "0.5 A"
+      ],
+      "answer": 1,
+      "hint": "I = V ÷ R.",
+      "again": "Divide the volts by the ohms."
+     }
+    },
+    {
+     "id": "p-light",
+     "title": "Speed of light",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Light in empty space travels about 300,000 km each second. Nothing with mass can reach it.",
+     "simpler": "Light is the fastest thing we know.",
+     "example": "Sunlight takes about 8 minutes to reach Earth",
+     "another": "Moonlight takes a little over 1 second",
+     "task": "Find how far light goes in 10 seconds.",
+     "question": {
+      "prompt": "Seeing the Sun, you see it as it was about",
+      "options": [
+       "8 minutes ago",
+       "8 seconds ago",
+       "8 hours ago"
+      ],
+      "answer": 0,
+      "hint": "Think about the travel time.",
+      "again": "The light left the Sun about 8 minutes before it reached you."
+     }
+    }
+   ],
+   "project": {
+    "title": "Explain a circuit",
+    "checklist": [
+     "Draw a cell, wire and bulb",
+     "Label current direction",
+     "Explain what a switch does"
+    ]
+   }
+  }
+ ]
+}

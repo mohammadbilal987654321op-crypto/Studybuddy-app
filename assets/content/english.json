@@ -1,0 +1,64 @@
+{
+ "id": "english",
+ "title": "English",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "e-noun",
+     "title": "Nouns and verbs",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A noun names a person, place or thing. A verb shows an action or state.",
+     "simpler": "Nouns are names, verbs are doings.",
+     "example": "The girl runs.",
+     "another": "Ravi is happy.",
+     "task": "Write a sentence and mark both.",
+     "question": {
+      "prompt": "Which is the verb in \"Birds sing loudly\"?",
+      "options": [
+       "sing",
+       "Birds",
+       "loudly"
+      ],
+      "answer": 0,
+      "hint": "What are they doing?",
+      "again": "Find the action word."
+     }
+    },
+    {
+     "id": "e-tense",
+     "title": "Past, present, future",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Tense shows when something happens.",
+     "simpler": "Yesterday, today, tomorrow.",
+     "example": "I walked. I walk. I will walk.",
+     "another": "She ate. She eats. She will eat.",
+     "task": "Write one sentence in three tenses.",
+     "question": {
+      "prompt": "Past tense of \"go\"?",
+      "options": [
+       "goed",
+       "going",
+       "went"
+      ],
+      "answer": 2,
+      "hint": "It is irregular.",
+      "again": "Some verbs change completely in the past."
+     }
+    }
+   ],
+   "project": {
+    "title": "My day",
+    "checklist": [
+     "Write five sentences",
+     "Use two tenses",
+     "Check capitals and full stops"
+    ]
+   }
+  }
+ ]
+}

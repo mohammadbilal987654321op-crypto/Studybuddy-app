@@ -1,0 +1,121 @@
+{
+ "id": "astronomy",
+ "title": "Astronomy",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "a-day",
+     "title": "Day and night",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Earth spins once about every 24 hours. The side facing the Sun has day.",
+     "simpler": "Earth turns, so the Sun seems to move.",
+     "example": "Sunrise is your side turning towards the Sun",
+     "another": "When India has noon, the USA has night",
+     "task": "Use a torch and ball to show night.",
+     "question": {
+      "prompt": "What causes day and night?",
+      "options": [
+       "The Sun circling Earth",
+       "Earth spinning",
+       "Clouds"
+      ],
+      "answer": 1,
+      "hint": "Which one is turning?",
+      "again": "Earth rotates, carrying you in and out of sunlight."
+     }
+    },
+    {
+     "id": "a-moon",
+     "title": "Phases of the Moon",
+     "minutes": 10,
+     "checked": false,
+     "explain": "We see different amounts of the Moon's sunlit half as it orbits Earth.",
+     "simpler": "Same Moon, different view of its lit side.",
+     "example": "New Moon: lit side faces away",
+     "another": "Full Moon: lit side faces us",
+     "task": "Sketch the Moon for a week.",
+     "question": {
+      "prompt": "Phases are mainly caused by",
+      "options": [
+       "Earth's shadow",
+       "our view of the sunlit half",
+       "the Moon making light"
+      ],
+      "answer": 1,
+      "hint": "Earth's shadow causes eclipses instead.",
+      "again": "Half the Moon is always lit. The amount we see changes."
+     }
+    },
+    {
+     "id": "a-planets",
+     "title": "The solar system",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Eight planets orbit the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+     "simpler": "The Sun has eight planets going round.",
+     "example": "Jupiter is the largest",
+     "another": "Mercury is closest to the Sun",
+     "task": "Write the planets in order.",
+     "question": {
+      "prompt": "Which planet is largest?",
+      "options": [
+       "Saturn",
+       "Jupiter",
+       "Earth"
+      ],
+      "answer": 1,
+      "hint": "It is fifth from the Sun.",
+      "again": "Saturn is big, but one planet is bigger."
+     }
+    }
+   ],
+   "project": {
+    "title": "Sky journal",
+    "checklist": [
+     "Never look directly at the Sun",
+     "Watch the Moon for a week",
+     "Draw its shape"
+    ]
+   }
+  },
+  {
+   "title": "Going further",
+   "topics": [
+    {
+     "id": "a-star",
+     "title": "Stars and light years",
+     "minutes": 10,
+     "checked": false,
+     "explain": "The Sun is a star. A light year is the distance light travels in one year.",
+     "simpler": "A light year measures distance, not time.",
+     "example": "Proxima Centauri is about 4.2 light years away",
+     "another": "The Milky Way is our galaxy",
+     "task": "Explain a light year to someone.",
+     "question": {
+      "prompt": "A light year measures",
+      "options": [
+       "time",
+       "brightness",
+       "distance"
+      ],
+      "answer": 2,
+      "hint": "Read the definition again.",
+      "again": "It is how far light gets in a year."
+     }
+    }
+   ],
+   "project": {
+    "title": "Scale model",
+    "checklist": [
+     "Choose a scale",
+     "Place planets along a path",
+     "Note the gaps"
+    ]
+   }
+  }
+ ]
+}

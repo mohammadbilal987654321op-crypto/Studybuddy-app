@@ -1,0 +1,143 @@
+{
+ "id": "maths",
+ "title": "Maths",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "m-frac",
+     "title": "Fractions",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A fraction shows equal parts of a whole. The bottom number counts the parts, the top counts how many you take.",
+     "simpler": "Cut a roti into equal pieces and count yours.",
+     "example": "1/4 = one of four equal parts",
+     "another": "3/8 = three of eight slices",
+     "task": "Draw a circle and shade 2/3.",
+     "question": {
+      "prompt": "Which is bigger?",
+      "options": [
+       "1/3",
+       "1/5",
+       "1/2"
+      ],
+      "answer": 2,
+      "hint": "Fewer pieces means bigger pieces.",
+      "again": "Share one cake between 2 people, then between 3. Who gets more each?"
+     }
+    },
+    {
+     "id": "m-percent",
+     "title": "Percentages",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Per cent means out of 100.",
+     "simpler": "50% is half.",
+     "example": "25% of 80 = 20",
+     "another": "10% of 350 = 35",
+     "task": "Find 20% of your age.",
+     "question": {
+      "prompt": "What is 10% of 200?",
+      "options": [
+       "10",
+       "20",
+       "2"
+      ],
+      "answer": 1,
+      "hint": "Divide by 10.",
+      "again": "10% means one tenth. Split 200 into 10 equal groups."
+     }
+    },
+    {
+     "id": "m-algebra",
+     "title": "Simple equations",
+     "minutes": 10,
+     "checked": false,
+     "explain": "An equation says two sides are equal. Do the same thing to both sides to find the unknown.",
+     "simpler": "It is a balanced scale.",
+     "example": "x + 3 = 10, so x = 7",
+     "another": "2x = 12, so x = 6",
+     "task": "Make your own equation with answer 5.",
+     "question": {
+      "prompt": "Solve 3x + 2 = 14.",
+      "options": [
+       "3",
+       "6",
+       "4"
+      ],
+      "answer": 2,
+      "hint": "First take 2 from both sides.",
+      "again": "3x = 12. Now share 12 into 3 equal parts."
+     }
+    }
+   ],
+   "project": {
+    "title": "Plan a shopping budget",
+    "checklist": [
+     "List five items with prices",
+     "Add the total",
+     "Work out a 10% discount"
+    ]
+   }
+  },
+  {
+   "title": "Going further",
+   "topics": [
+    {
+     "id": "m-pyth",
+     "title": "Pythagoras theorem",
+     "minutes": 10,
+     "checked": false,
+     "explain": "In a right-angled triangle, a² + b² = c², where c is the longest side.",
+     "simpler": "Squares on the two short sides add up to the square on the long side.",
+     "example": "3, 4, 5: 9 + 16 = 25",
+     "another": "6, 8, 10: 36 + 64 = 100",
+     "task": "Check if 5, 12, 13 fits.",
+     "question": {
+      "prompt": "Short sides are 6 and 8. The long side is?",
+      "options": [
+       "14",
+       "10",
+       "48"
+      ],
+      "answer": 1,
+      "hint": "Square, add, then take the square root.",
+      "again": "36 + 64 = 100. Which number times itself is 100?"
+     }
+    },
+    {
+     "id": "m-prob",
+     "title": "Probability",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Probability is favourable outcomes divided by all equally likely outcomes.",
+     "simpler": "How many ways you win, out of all ways.",
+     "example": "Coin heads: 1/2",
+     "another": "Rolling a 6: 1/6",
+     "task": "Find the chance of an even number on a die.",
+     "question": {
+      "prompt": "Chance of rolling more than 4 on a die?",
+      "options": [
+       "4/6",
+       "2/6",
+       "1/6"
+      ],
+      "answer": 1,
+      "hint": "Which faces are more than 4?",
+      "again": "Only 5 and 6 count, out of six faces."
+     }
+    }
+   ],
+   "project": {
+    "title": "Dice experiment",
+    "checklist": [
+     "Roll a die 30 times",
+     "Record results",
+     "Compare with 1/6"
+    ]
+   }
+  }
+ ]
+}

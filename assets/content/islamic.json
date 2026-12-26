@@ -1,0 +1,143 @@
+{
+ "id": "islamic",
+ "title": "Islamic history and principles",
+ "code": false,
+ "stages": [
+  {
+   "title": "Principles",
+   "topics": [
+    {
+     "id": "i-pillars",
+     "title": "The Five Pillars",
+     "minutes": 10,
+     "checked": false,
+     "explain": "In Sunni teaching the Five Pillars are shahadah (declaration of faith), salah (prayer), zakat (charity), sawm (fasting in Ramadan) and hajj (pilgrimage, for those able). Shia traditions group the core duties differently.",
+     "simpler": "Five main acts of worship.",
+     "example": "Zakat shares wealth with people in need",
+     "another": "Hajj is made to Makkah",
+     "task": "Explain one pillar in your own words.",
+     "question": {
+      "prompt": "Which pillar is fasting in Ramadan?",
+      "options": [
+       "Sawm",
+       "Zakat",
+       "Hajj"
+      ],
+      "answer": 0,
+      "hint": "Zakat is about giving.",
+      "again": "Salah is prayer, zakat is charity, and the fast has its own name."
+     }
+    },
+    {
+     "id": "i-character",
+     "title": "Good character",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Islam teaches honesty, kindness, justice, patience and care for parents and neighbours.",
+     "simpler": "Faith shows in how you treat people.",
+     "example": "Returning something you found",
+     "another": "Helping a neighbour",
+     "task": "Do one kind act today.",
+     "question": {
+      "prompt": "Which fits these teachings?",
+      "options": [
+       "Cheating in a test",
+       "Mocking someone",
+       "Keeping a promise"
+      ],
+      "answer": 2,
+      "hint": "Think of honesty.",
+      "again": "Choose the action that others can trust."
+     }
+    }
+   ],
+   "project": {
+    "title": "Kindness week",
+    "checklist": [
+     "Help at home",
+     "Tell the truth when it is hard",
+     "Write what you noticed"
+    ]
+   }
+  },
+  {
+   "title": "History",
+   "topics": [
+    {
+     "id": "i-start",
+     "title": "The beginning",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Prophet Muhammad (peace be upon him) was born in Makkah around 570 CE. Muslims believe the first revelation of the Quran came to him around 610.",
+     "simpler": "Islam's message was first preached in Makkah.",
+     "example": "First revelation: cave of Hira",
+     "another": "Early followers included Khadijah",
+     "task": "Make a two-date timeline.",
+     "question": {
+      "prompt": "In which city was the Prophet born?",
+      "options": [
+       "Makkah",
+       "Madinah",
+       "Jerusalem"
+      ],
+      "answer": 0,
+      "hint": "It is where hajj is made.",
+      "again": "He later moved to Madinah, but was born elsewhere."
+     }
+    },
+    {
+     "id": "i-hijra",
+     "title": "The Hijra",
+     "minutes": 10,
+     "checked": false,
+     "explain": "In 622 CE the Prophet and his followers moved from Makkah to Madinah. The Islamic calendar counts from this year.",
+     "simpler": "A move that started a new community.",
+     "example": "Year 1 AH begins in 622 CE",
+     "another": "Madinah was earlier called Yathrib",
+     "task": "Find the current Islamic year.",
+     "question": {
+      "prompt": "The Islamic calendar begins with the",
+      "options": [
+       "first revelation",
+       "Hijra",
+       "birth of the Prophet"
+      ],
+      "answer": 1,
+      "hint": "Think of the move.",
+      "again": "The year of the journey to Madinah was chosen."
+     }
+    },
+    {
+     "id": "i-after",
+     "title": "After the Prophet",
+     "minutes": 10,
+     "checked": false,
+     "explain": "The Prophet died in 632 CE. Abu Bakr became the first caliph. Sunni and Shia Muslims differ on who should have led: Shia Muslims hold that Ali was the rightful successor.",
+     "simpler": "People disagreed about leadership.",
+     "example": "Sunni count Abu Bakr as first of four early caliphs",
+     "another": "Shia honour Ali as the first Imam",
+     "task": "Note one thing you want to ask a teacher.",
+     "question": {
+      "prompt": "Who became the first caliph in 632?",
+      "options": [
+       "Ali",
+       "Umar",
+       "Abu Bakr"
+      ],
+      "answer": 2,
+      "hint": "He was a close companion of the Prophet.",
+      "again": "Ali and Umar led later as caliphs."
+     }
+    }
+   ],
+   "project": {
+    "title": "Timeline",
+    "checklist": [
+     "Mark 570, 610, 622 and 632",
+     "Write one line for each",
+     "Check it with a knowledgeable adult"
+    ]
+   }
+  }
+ ]
+}

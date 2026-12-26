@@ -1,0 +1,106 @@
+{
+ "id": "ai",
+ "title": "AI Engineering",
+ "code": true,
+ "stages": [
+  {
+   "title": "Python",
+   "project": {
+    "title": "Score keeper",
+    "checklist": [
+     "Stores a score in a variable",
+     "Adds points",
+     "Prints the total"
+    ]
+   },
+   "topics": [
+    {
+     "id": "py-print",
+     "title": "Showing messages with print()",
+     "minutes": 8,
+     "checked": false,
+     "explain": "print() shows something on the screen. Put text inside quotes.",
+     "simpler": "print() makes the computer say something.",
+     "example": "print(\"Hello\")",
+     "another": "print(\"I am learning\")",
+     "task": "Write a line that shows your favourite food.",
+     "question": {
+      "prompt": "What does print(\"Hi\") show?",
+      "options": [
+       "Hi",
+       "\"Hi\"",
+       "print"
+      ],
+      "answer": 0,
+      "hint": "The quotes only mark where the text starts and ends.",
+      "again": "Think of quotes as a box. print() shows what is inside the box, not the box."
+     }
+    },
+    {
+     "id": "py-variables",
+     "title": "Variables: names for values",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A variable is a label you stick on a value so you can use it again.",
+     "simpler": "It is a named box. You put something in and ask for it by name.",
+     "example": "score = 10\nprint(score)",
+     "another": "name = \"Asha\"\nprint(name)",
+     "task": "Make a variable called age and print it.",
+     "question": {
+      "prompt": "What is shown?\nx = 4\nx = 7\nprint(x)",
+      "options": [
+       "4",
+       "7",
+       "x"
+      ],
+      "answer": 1,
+      "hint": "Read from top to bottom.",
+      "again": "The label x can only be on one value. The second line moves it from 4 to 7."
+     }
+    },
+    {
+     "id": "py-maths",
+     "title": "Doing sums",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Python can add (+), subtract (-), multiply (*) and divide (/).",
+     "simpler": "Python works like a calculator.",
+     "example": "print(3 + 4)",
+     "another": "apples = 5\nprint(apples * 2)",
+     "task": "Print how many minutes are in 3 hours.",
+     "question": {
+      "prompt": "What is shown?\nprint(2 + 3 * 2)",
+      "options": [
+       "10",
+       "8",
+       "7"
+      ],
+      "answer": 1,
+      "hint": "Which happens first, + or *?",
+      "again": "Multiply first: 3 * 2 is 6. Then add 2."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Data",
+   "topics": []
+  },
+  {
+   "title": "Maths",
+   "topics": []
+  },
+  {
+   "title": "Machine learning",
+   "topics": []
+  },
+  {
+   "title": "Neural networks",
+   "topics": []
+  },
+  {
+   "title": "AI apps",
+   "topics": []
+  }
+ ]
+}

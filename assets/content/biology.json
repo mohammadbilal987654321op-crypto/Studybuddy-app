@@ -1,0 +1,86 @@
+{
+ "id": "biology",
+ "title": "Biology",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "b-cell",
+     "title": "Cells",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Living things are made of cells.",
+     "simpler": "Cells are tiny units of life.",
+     "example": "Red blood cells carry oxygen",
+     "another": "Root hair cells take in water",
+     "task": "Draw a plant cell.",
+     "question": {
+      "prompt": "Which do plant cells have but animal cells lack?",
+      "options": [
+       "Nucleus",
+       "Cell wall",
+       "Cell membrane"
+      ],
+      "answer": 1,
+      "hint": "What keeps plants firm?",
+      "again": "Both have a nucleus and membrane. Plants add a stiff outer layer."
+     }
+    },
+    {
+     "id": "b-photo",
+     "title": "Photosynthesis",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Plants use light to make glucose from carbon dioxide and water, releasing oxygen.",
+     "simpler": "Plants cook food with sunlight.",
+     "example": "Leaves in sunlight",
+     "another": "Pond weed giving off bubbles",
+     "task": "List what a plant needs.",
+     "question": {
+      "prompt": "Which gas do plants release in photosynthesis?",
+      "options": [
+       "Carbon dioxide",
+       "Oxygen",
+       "Nitrogen"
+      ],
+      "answer": 1,
+      "hint": "We breathe it.",
+      "again": "Carbon dioxide goes in; the other gas comes out."
+     }
+    },
+    {
+     "id": "b-heart",
+     "title": "The heart",
+     "minutes": 10,
+     "checked": false,
+     "explain": "The heart pumps blood that carries oxygen and nutrients.",
+     "simpler": "A pump that never rests.",
+     "example": "Arteries carry blood away from the heart",
+     "another": "Veins carry it back",
+     "task": "Count your pulse for one minute.",
+     "question": {
+      "prompt": "Which vessels carry blood away from the heart?",
+      "options": [
+       "Arteries",
+       "Veins",
+       "Nerves"
+      ],
+      "answer": 0,
+      "hint": "A for away.",
+      "again": "Veins bring blood back."
+     }
+    }
+   ],
+   "project": {
+    "title": "Plant diary",
+    "checklist": [
+     "Grow a seed",
+     "Note changes for a week",
+     "Say what it needed"
+    ]
+   }
+  }
+ ]
+}

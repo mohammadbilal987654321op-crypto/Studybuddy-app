@@ -1,0 +1,86 @@
+{
+ "id": "computing",
+ "title": "Computer science",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "cs-algo",
+     "title": "Algorithms",
+     "minutes": 10,
+     "checked": false,
+     "explain": "An algorithm is a clear list of steps that solves a problem.",
+     "simpler": "A recipe for a computer.",
+     "example": "Steps to make tea",
+     "another": "Finding a word in a dictionary",
+     "task": "Write steps for brushing teeth.",
+     "question": {
+      "prompt": "A good algorithm needs",
+      "options": [
+       "clear steps in order",
+       "a fast computer",
+       "many colours"
+      ],
+      "answer": 0,
+      "hint": "Think of a recipe.",
+      "again": "Steps matter even with pen and paper."
+     }
+    },
+    {
+     "id": "cs-binary",
+     "title": "Binary numbers",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Computers store data using 0 and 1. Places are worth 1, 2, 4, 8 from the right.",
+     "simpler": "Counting with only two digits.",
+     "example": "101 = 4 + 1 = 5",
+     "another": "110 = 4 + 2 = 6",
+     "task": "Write 7 in binary.",
+     "question": {
+      "prompt": "What is binary 11?",
+      "options": [
+       "11",
+       "3",
+       "2"
+      ],
+      "answer": 1,
+      "hint": "Add the place values.",
+      "again": "Right place is 1, next is 2."
+     }
+    },
+    {
+     "id": "cs-safe",
+     "title": "Online safety",
+     "minutes": 10,
+     "checked": false,
+     "explain": "Use long, different passwords and do not share them or personal details with strangers.",
+     "simpler": "Keep your keys to yourself.",
+     "example": "A passphrase of several words",
+     "another": "Asking an adult before clicking a strange link",
+     "task": "Check that one password of yours is not reused.",
+     "question": {
+      "prompt": "A stranger online asks your address. You should",
+      "options": [
+       "send it",
+       "send your school name instead",
+       "not share it and tell a trusted adult"
+      ],
+      "answer": 2,
+      "hint": "Protect all personal details.",
+      "again": "A school name also shows where to find you."
+     }
+    }
+   ],
+   "project": {
+    "title": "Safety poster",
+    "checklist": [
+     "Three rules",
+     "One example",
+     "Show a family member"
+    ]
+   }
+  }
+ ]
+}

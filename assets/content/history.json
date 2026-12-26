@@ -1,0 +1,86 @@
+{
+ "id": "history",
+ "title": "World and Indian history",
+ "code": false,
+ "stages": [
+  {
+   "title": "Basics",
+   "topics": [
+    {
+     "id": "h-indus",
+     "title": "Indus Valley Civilisation",
+     "minutes": 10,
+     "checked": false,
+     "explain": "An early urban civilisation, at its height about 2600 to 1900 BCE, with planned towns and drains.",
+     "simpler": "Very old, well planned cities.",
+     "example": "Mohenjo-daro",
+     "another": "Harappa",
+     "task": "Find these on a map.",
+     "question": {
+      "prompt": "The Indus cities are known for",
+      "options": [
+       "planned streets and drains",
+       "steam engines",
+       "printed books"
+      ],
+      "answer": 0,
+      "hint": "Think about town planning.",
+      "again": "Engines and printing came thousands of years later."
+     }
+    },
+    {
+     "id": "h-ashoka",
+     "title": "Ashoka",
+     "minutes": 10,
+     "checked": false,
+     "explain": "A Maurya emperor of the 3rd century BCE who turned towards non-violence after the Kalinga war.",
+     "simpler": "A ruler who changed after seeing war.",
+     "example": "Rock and pillar edicts",
+     "another": "The lion capital at Sarnath",
+     "task": "Say what made him change.",
+     "question": {
+      "prompt": "Which war changed Ashoka?",
+      "options": [
+       "Kalinga",
+       "Panipat",
+       "Plassey"
+      ],
+      "answer": 0,
+      "hint": "It was on the east coast.",
+      "again": "The other two were fought many centuries later."
+     }
+    },
+    {
+     "id": "h-1947",
+     "title": "Independence of India",
+     "minutes": 10,
+     "checked": false,
+     "explain": "India became independent on 15 August 1947, when Pakistan was also created.",
+     "simpler": "British rule ended in 1947.",
+     "example": "Constitution came into force 26 January 1950",
+     "another": "Partition caused mass migration",
+     "task": "Ask an elder what they know about it.",
+     "question": {
+      "prompt": "In which year did India become independent?",
+      "options": [
+       "1950",
+       "1919",
+       "1947"
+      ],
+      "answer": 2,
+      "hint": "1950 is Republic Day.",
+      "again": "The constitution came three years after independence."
+     }
+    }
+   ],
+   "project": {
+    "title": "Family history",
+    "checklist": [
+     "Interview an elder",
+     "Note a date",
+     "Put it on a timeline"
+    ]
+   }
+  }
+ ]
+}
