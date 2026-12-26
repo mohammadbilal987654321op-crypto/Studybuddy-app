@@ -1,0 +1,4 @@
+# Code check settings.
+analyzer:
+  exclude:
+    - build/**
